@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title description">
+  <title id="title">Jay Yadav | Full-stack engineer</title>
+  <desc id="description">A custom midnight blue and teal banner for Jay Yadav, full-stack engineer and product-minded founder in Kathmandu, Nepal.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="0.58" stop-color="#102238"/>
+      <stop offset="1" stop-color="#102d38"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1010 142) rotate(90) scale(230 300)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14b8a6" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#9cc5d2" stroke-opacity="0.09"/>
+    </pattern>
+    <linearGradient id="accent" x1="72" y1="0" x2="596" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="340" rx="24" fill="url(#background)"/>
+  <rect width="1280" height="340" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="24" fill="url(#glow)"/>
+  <path d="M845 340 1125 60h155M940 340l280-280M1040 340l240-240" fill="none" stroke="#80d8d0" stroke-opacity="0.16" stroke-width="2"/>
+  <circle cx="1104" cy="122" r="92" fill="none" stroke="#67e8d0" stroke-opacity="0.26" stroke-width="1.5"/>
+  <circle cx="1104" cy="122" r="66" fill="none" stroke="#67e8d0" stroke-opacity="0.2" stroke-width="1.5"/>
+  <circle cx="1104" cy="122" r="7" fill="#67e8d0"/>
+  <circle cx="1170" cy="122" r="4" fill="#93c5fd"/>
+  <circle cx="1038" cy="122" r="4" fill="#93c5fd"/>
+  <circle cx="1104" cy="56" r="4" fill="#93c5fd"/>
+  <circle cx="1104" cy="188" r="4" fill="#93c5fd"/>
+  <path d="M72 70h52" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <text x="72" y="106" fill="#9db9ca" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="3">FULL-STACK ENGINEER  /  PRODUCT-MINDED FOUNDER</text>
+  <text x="68" y="181" fill="#f3f8fc" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Jay Yadav</text>
+  <text x="72" y="225" fill="#c6d6e2" font-family="Segoe UI, Arial, sans-serif" font-size="22">Building practical web products and B2B software.</text>
+  <path d="M72 265h470" stroke="#9db9ca" stroke-opacity="0.3"/>
+  <text x="72" y="299" fill="#76e0d0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2">KATHMANDU, NEPAL  |  REACT  |  NEXT.JS  |  .NET  |  DJANGO</text>
+</svg>
